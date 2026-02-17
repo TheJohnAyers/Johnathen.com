@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>johnathen.com — Blog</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>johnathen.com</h1>
+      <p class="tagline">Thoughts, stories, and ideas</p>
+    </div>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h2>Welcome to johnathen.com</h2>
+      <p>A simple, focused space for writing without distractions.</p>
+      <a href="#posts" class="btn-primary">Read the latest posts</a>
+    </div>
+  </section>
+
+  <main class="container" id="posts">
+    <h3 class="section-title">Latest Posts</h3>
+
+    <article class="post-card">
+      <h2><a href="posts/first-post.html">First Post Title</a></h2>
+      <p class="date">February 2026</p>
+      <p class="excerpt">
+        This is a short preview of the blog post. Click to read more.
+      </p>
+      <a href="posts/first-post.html" class="read-more">Read more →</a>
+    </article>
+
+    <article class="post-card">
+      <h2><a href="posts/another-post.html">Another Post</a></h2>
+      <p class="date">February 2026</p>
+      <p class="excerpt">
+        Another example post with a short description.
+      </p>
+      <a href="posts/another-post.html" class="read-more">Read more →</a>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 johnathen.com</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — johnathen.com</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>johnathen.com</h1>
+      <p class="tagline">Thoughts, stories, and ideas</p>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <article class="post">
+      <h2>About Me</h2>
+      <p>
+        Welcome to johnathen.com — a simple blog where I share thoughts,
+        stories, ideas, and whatever else feels worth writing down.
+      </p>
+      <p>
+        This site is intentionally minimal: just HTML and CSS, no frameworks,
+        no build tools. The goal is to keep the focus on writing and clarity.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 johnathen.com</p>
+  </footer>
+</body>
+</html>
